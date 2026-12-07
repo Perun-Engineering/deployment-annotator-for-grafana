@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	go.uber.org/zap v1.28.0
 	golang.org/x/text v0.44.0
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
 	sigs.k8s.io/controller-runtime v0.25.3
 )
 
