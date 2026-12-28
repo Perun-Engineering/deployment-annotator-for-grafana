@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	go.uber.org/zap v1.28.0
 	golang.org/x/text v0.45.0
-	k8s.io/api v0.37.4
+	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	sigs.k8s.io/controller-runtime v0.25.3
 )
