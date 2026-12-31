@@ -18,6 +18,12 @@ updates:
     labels:
       - "dependencies"
       - "go"
+    ignore:
+      # controller-runtime sets the supported Kubernetes minor version
+      - dependency-name: "k8s.io/*"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
 
   # Docker
   - package-ecosystem: "docker"
