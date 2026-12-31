@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- semantic-release-generated changelog -->
 
+## [1.5.17](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/compare/v1.5.16...v1.5.17) (2026-12-31)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update golang.org/x/net to v0.65.0 ([93e0ddd](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/93e0ddd7e5ee99be63b97c48527a8eb07a29df1f))
+
 ## [1.5.16](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/compare/v1.5.15...v1.5.16) (2026-12-31)
 
 
