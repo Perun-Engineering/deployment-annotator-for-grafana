@@ -74,7 +74,7 @@ jobs:
 
       - name: Run govulncheck
         run: |
-          govulncheck -json ./... > govulncheck-results.json || true
+          govulncheck -json ./... > govulncheck-results.json
 
       - name: Upload govulncheck results
         uses: actions/upload-artifact@v7
@@ -82,12 +82,8 @@ jobs:
           name: govulncheck-results
           path: govulncheck-results.json
 
-      - name: Check for high severity vulnerabilities
-        run: |
-          if govulncheck ./... | grep -i "high\|critical"; then
-            echo "High or critical vulnerabilities found!"
-            exit 1
-          fi
+      - name: Check for vulnerabilities
+        run: govulncheck ./...
 
   # Container image security scanning
   container-scan:
