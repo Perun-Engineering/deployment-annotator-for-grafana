@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- semantic-release-generated changelog -->
 
+## [1.5.16](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/compare/v1.5.15...v1.5.16) (2026-12-31)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** revert k8s.io modules to v0.37.4 ([c407819](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/c407819379a196e463c0ff0244b975d3cc3dffc8))
+* **release:** remove the cache write from the image build ([ff4e292](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/ff4e2921ea9e2a437458f211ebd30dbf30198a49))
+
+
+### 📦 Dependencies
+
+* **deps:** bump golang.org/x/text from 0.43.0 to 0.44.0 ([525f038](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/525f038f1e5cd7161203187f02a575cb3a41551f))
+* **deps:** bump golang.org/x/text from 0.44.0 to 0.45.0 ([009b83e](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/009b83ee2f00d624078a3925fc3384927c0b8b3b))
+* **deps:** bump k8s.io/api from 0.37.2 to 0.37.3 ([429f1e2](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/429f1e2ceadb7ab1ad10c06944db7cafd489556e))
+* **deps:** bump k8s.io/api from 0.37.3 to 0.37.4 ([2d3413b](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/2d3413b73662415e336cde32540dd027b8cb830c))
+* **deps:** bump k8s.io/api from 0.37.4 to 0.38.0 ([726dc60](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/726dc6046fff9e5f19b163ee2258b6fc3139655f))
+* **deps:** bump k8s.io/apimachinery from 0.37.4 to 0.38.0 ([7ea2ec6](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/7ea2ec6e71743bb4c7bbc4f242137193313b7c49))
+* **deps:** bump sigs.k8s.io/controller-runtime from 0.25.2 to 0.25.3 ([eb3e637](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/commit/eb3e6371936eef923da8571a8f1575898428623b))
+
 ## [1.5.15](https://github.com/Perun-Engineering/deployment-annotator-for-grafana/compare/v1.5.14...v1.5.15) (2026-11-10)
 
 
