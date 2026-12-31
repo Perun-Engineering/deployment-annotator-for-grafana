@@ -2,6 +2,8 @@ module github.com/perun-engineering/deployment-annotator-for-grafana
 
 go 1.26.0
 
+toolchain go1.26.12
+
 require (
 	go.uber.org/zap v1.28.0
 	golang.org/x/text v0.45.0
